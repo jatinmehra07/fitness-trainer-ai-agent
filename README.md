@@ -1,8 +1,10 @@
-# AI Fitness Trainer
+# AI Fitness Trainer (codeflex.ai)
 
-A voice-first AI fitness coaching web application built with **Next.js 16, Vapi AI, Google Gemini, Convex, and Clerk** for personalized workout plans and real-time guided sessions.
+A voice-first AI fitness coaching web application built with **Next.js 16, Vapi AI, Google Gemini, Convex, and Clerk** for personalized workout plans, diet routines, and real-time guided sessions.
 
 **Live Demo:** [fitness-trainer-ai-agent-b8cr.vercel.app](https://fitness-trainer-ai-agent-b8cr.vercel.app)
+
+![codeflex.ai Live Preview](./docs/preview.png)
 
 ## Key Features
 
